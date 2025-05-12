@@ -75,6 +75,7 @@ ip access-group "BLOQUEO-PROVEEDOR" vlan-in
 exit
 
 ```
+![Imagen de WhatsApp 2025-05-12 a las 11 04 42_773692d8](https://github.com/user-attachments/assets/c7c92950-c9e6-4b9e-b7d2-eadb177f6690)
 
 
 
