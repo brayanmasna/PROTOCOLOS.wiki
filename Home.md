@@ -56,8 +56,25 @@
      name "servidor de pruebas"
 ```
 
+6. Finalmente creamos la ACCESS LIST en el Core
 
+```
+ip access-list extended BLOQUEO-PROVEEDOR
+   4 deny tcp host 192.168.190.10 host 192.168.120.54  range 21 443
+   6 deny udp host 192.168.190.10 host 192.168.120.54 range 21 443
+   10 permit ip host 192.168.190.10 host192.168.120.54 0.0.0.0
+   20 deny ip any any
+   exit
+```
 
+7. Agregamos la access list creada en la vlan 190
+
+```
+vlan 190
+ip access-group "BLOQUEO-PROVEEDOR" vlan-in
+exit
+
+```
 
 
 
