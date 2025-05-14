@@ -16,3 +16,9 @@ ip ssh time-out 60
 
 wr me
 ```
+
+`
+interface GigabitEthernet0/0
+ip address 172.30.12.1 255.255.255.0
+no shutdown
+`
