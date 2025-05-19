@@ -3,7 +3,7 @@ CAPA 2
 * creamos las vlans
 * asignamos al SW2 como root bridge
 ```
-spanning-tree vlan 1 priority primary
+spanning-tree vlan 1 priority 4096
 ```
 
 **topologia**
@@ -23,6 +23,9 @@ lldp run
 interface range ethernet 0/0-2
 switchport trunk encapsulation dot1q
 switchport mode trunk
+switchport nonegotiate
+switchport trunk native vlan 7
+switchport trunk allowed vlan 7,10,20,30,40,50,60,70,80,90
 !
 vlan 7
 vlan 10
@@ -71,6 +74,9 @@ lldp run
 interface range ethernet 0/0-2
 switchport trunk encapsulation dot1q
 switchport mode trunk
+switchport nonegotiate
+switchport trunk native vlan 7
+switchport trunk allowed vlan 7,10,20,30,40,50,60,70,80,90
 !
 vlan 7
 vlan 10
@@ -83,3 +89,82 @@ vlan 70
 vlan 80
 vlan 90
 ```
+### hacemos que el SW1 sea root bridge para la vlan 7,10,20,30,40,50  y SW2 sea root bridge para la vlan 60,70,80,90
+
+```
+SW1
+conf t
+spanning-tree vlan 7,10,20,30,40,50 priority 4096
+spanning-tree vlan 60,70,80,90 priority 8192
+```
+
+```
+SW2
+spanning-tree vlan 7,10,20,30,40,50 priority 8192
+spanning-tree vlan 60,70,80,90 priority 4096
+```
+
+### para los switches distribucion SW3 y sw4
+
+```
+sw3
+spanning-tree vlan 7,10,20,30,40,50,60,70,80,90 priority 12288
+```
+
+```
+sw4
+spanning-tree vlan 7,10,20,30,40,50,60,70,80,90 priority 12288
+```
+
+### ahora validamos,supongamos que los puertos eth 0/0-2 lo ponemos en shutdown
+
+```
+SW1
+conf
+interface range eth 0/0-2
+shutdown
+```
+
+**en la imagen se observa que ahora SW2 es el root para la vlan 10,20**
+![image](https://github.com/user-attachments/assets/a6cdb2ce-9732-4873-acba-8d9586d7c61f)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
