@@ -199,6 +199,36 @@ spanning-tree vlan 1 port-priority 64
 
 ![image](https://github.com/user-attachments/assets/1216e87c-39ab-450f-a23e-32e354c8316e)
 
+* teoria
+
+![image](https://github.com/user-attachments/assets/080719e8-df14-4a96-a09e-53134bf0588c)
+
+![image](https://github.com/user-attachments/assets/87b44ef6-65b4-4c8a-a540-ed279ef296c7)
+
+
+
+**RAPID SPANNING-TREE   RSTP 802.1W**
+***
+
+![image](https://github.com/user-attachments/assets/9a661579-faa7-4af6-a32e-7f2bdaad7d5f)
+
+![image](https://github.com/user-attachments/assets/75262c3a-1d5d-4bf8-bba3-beb73733d80f)
+
+![image](https://github.com/user-attachments/assets/14014bed-1c8d-4a70-8294-53d4add73ea2)
+
+![image](https://github.com/user-attachments/assets/74f34a1a-c246-40fd-8e33-dbee37a98a54)
+
+![image](https://github.com/user-attachments/assets/9cb8c4bd-1c17-40b8-a4b0-a0e14a566492)
+
+![image](https://github.com/user-attachments/assets/88548680-0513-4489-aa1f-e4e8b946d8fa)
+
+![image](https://github.com/user-attachments/assets/455f174d-172f-4c15-9c0c-19b2c7a2f06a)
+
+![image](https://github.com/user-attachments/assets/f00e7602-45ce-4294-99d3-7ef95c4f1eda)
+
+![image](https://github.com/user-attachments/assets/ace82c2b-631f-4483-b7b4-1943cf47324e)
+
+![image](https://github.com/user-attachments/assets/1a54c4ee-932b-4c4c-96c6-50b6b358cabc)
 
 
 
