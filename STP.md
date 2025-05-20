@@ -132,7 +132,7 @@ shutdown
 ### para esta clase vamos hacer que el SW1 sera el root bridge
 ***
 
-* En la imagen se observa que el sw1 envia un bpdu con costo 0 al sw3 y el sw3 envia un bpdu con costo de 100 y el sw5 recibe ese costo 100 por la eth 0/0
+* En la imagen se observa que el sw1 envia un bpdu con costo 0 al sw3 por que el es el switch root bridge y el sw3 envia un bpdu con costo de 100 y el sw5 recibe ese costo 100 por la eth 0/0
 
 ![image](https://github.com/user-attachments/assets/849f6a03-b419-4d79-9ddf-c0fad74909be)
 
@@ -143,14 +143,31 @@ shutdown
 ![image](https://github.com/user-attachments/assets/11f7a6bc-c48c-4ef0-a4c4-e431bd7c493c)
 
 
+* Ahora queremos establecer un camino desde el sw5 al sw1  para la vlan 10
 
+```
+SW2
+interface e0/0
+spanning-tree vlan 10 cost 1
+```
 
+```
+SW4
+interface e0/0
+spanning-tree vlan 10 cost 1
+```
 
+```
+SW3
+interface e0/2
+spanning-tree vlan 10 cost 1
+```
 
-
-
-
-
+```
+SW5
+interface e0/0
+spanning-tree vlan 10 cost 1
+```
 
 
 
