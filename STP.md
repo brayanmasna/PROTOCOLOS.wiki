@@ -236,6 +236,7 @@ Le solicitamos al cliente que aumente su prioridad en su switch 6 y despues de 2
 
 ![image](https://github.com/user-attachments/assets/47bcf4bb-3db1-42bd-a7aa-7b9db6aa0cc3)
 
+![image](https://github.com/user-attachments/assets/8c959831-543e-4307-908f-7a452c7b9bec)
 
 ![image](https://github.com/user-attachments/assets/7ba49c94-f512-48af-8938-d8358ab63c2a)
 
