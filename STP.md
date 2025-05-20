@@ -255,13 +255,6 @@ Le solicitamos al cliente que aumente su prioridad en su switch 6 y despues de 2
 
 
 
-* MULTI SPANNING TREE
-***
-
-
-![image](https://github.com/user-attachments/assets/ace82c2b-631f-4483-b7b4-1943cf47324e)
-
-![image](https://github.com/user-attachments/assets/1a54c4ee-932b-4c4c-96c6-50b6b358cabc)
 
 
 
