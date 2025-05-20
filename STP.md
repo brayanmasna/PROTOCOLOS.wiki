@@ -226,6 +226,38 @@ spanning-tree vlan 1 port-priority 64
 
 ![image](https://github.com/user-attachments/assets/f00e7602-45ce-4294-99d3-7ef95c4f1eda)
 
+* LABORATORIO DE ROOT GUARD
+la configuracion de root guard se configura en puertos que estan conectados a otros switches desconocidos
+
+![image](https://github.com/user-attachments/assets/252479b0-c419-41a5-9e3c-fcff11815953)
+
+
+Le solicitamos al cliente que aumente su prioridad en su switch 6 y despues de 20 segundos este se restablece
+
+![image](https://github.com/user-attachments/assets/47bcf4bb-3db1-42bd-a7aa-7b9db6aa0cc3)
+
+
+![image](https://github.com/user-attachments/assets/7ba49c94-f512-48af-8938-d8358ab63c2a)
+
+![image](https://github.com/user-attachments/assets/2b60a6c6-6afd-420d-b06f-8e656f726eb7)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+* MULTI SPANNING TREE
+***
+
+
 ![image](https://github.com/user-attachments/assets/ace82c2b-631f-4483-b7b4-1943cf47324e)
 
 ![image](https://github.com/user-attachments/assets/1a54c4ee-932b-4c4c-96c6-50b6b358cabc)
