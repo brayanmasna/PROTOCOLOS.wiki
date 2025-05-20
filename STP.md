@@ -169,6 +169,15 @@ interface e0/0
 spanning-tree vlan 10 cost 1
 ```
 
+![image](https://github.com/user-attachments/assets/bae2bbce-964e-4783-9799-9b1132786cfa)
+
+* para la imagen de abajo se observa que el costo para llegar al switch 5 desde el switch 1 es 3
+
+![image](https://github.com/user-attachments/assets/3c5c4643-21b1-4234-93e3-6858b0a37a5f)
+
+* para llegar al switch 1 desde el switch 5 es 4
+
+![image](https://github.com/user-attachments/assets/f7909aa2-a100-4326-a5ee-4eb3072294b2)
 
 
 
