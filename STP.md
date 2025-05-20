@@ -123,15 +123,24 @@ SW1
 conf
 interface range eth 0/0-2
 shutdown
-```
+``` 
 
 **en la imagen se observa que ahora SW2 es el root para la vlan 10,20**
+
 ![image](https://github.com/user-attachments/assets/a6cdb2ce-9732-4873-acba-8d9586d7c61f)
 
+### para esta clase vamos hacer que el SW1 sera el root bridge
+***
+
+* En la imagen se observa que el sw1 envia un bpdu con costo 0 al sw3 y el sw3 envia un bpdu con costo de 100 y el sw5 recibe ese costo 100 por la eth 0/0
+
+![image](https://github.com/user-attachments/assets/849f6a03-b419-4d79-9ddf-c0fad74909be)
 
 
+* En la siguiente imagen se observa que el costo es 200 esto se debe a que el costo del sw5 para llegar al sw1 es 200 total
 
 
+![image](https://github.com/user-attachments/assets/11f7a6bc-c48c-4ef0-a4c4-e431bd7c493c)
 
 
 
