@@ -180,10 +180,24 @@ spanning-tree vlan 10 cost 1
 ![image](https://github.com/user-attachments/assets/f7909aa2-a100-4326-a5ee-4eb3072294b2)
 
 
+* este es otro caso de 2 switches conectados
+* si queremos bloquear el puerto 0/0 del switch 8 tendremos que aumentar la prioridad de puerto del sw7  
 
+![image](https://github.com/user-attachments/assets/1fc27d88-2e43-40ba-a30d-eec48e5322ab)
 
+```
+SW7
+interface e0/1
+spanning-tree vlan 1 port-priority 64
+```
 
+* en el sw8 podemos ver antes de configurar el port priority
 
+![image](https://github.com/user-attachments/assets/f55d330f-2555-489d-a973-9bd382cef722)
+
+*  despues de configurar se ve q cambio el bloquin
+
+![image](https://github.com/user-attachments/assets/1216e87c-39ab-450f-a23e-32e354c8316e)
 
 
 
